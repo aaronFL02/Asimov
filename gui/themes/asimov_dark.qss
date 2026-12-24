@@ -1,0 +1,402 @@
+/* =========================================================
+   Asimov — Monochrome Black / White / Grey Telemetry Theme
+   (Red reserved for Stop, Overspeed, and Wall Presence)
+   ========================================================= */
+
+QMainWindow,
+QWidget#centralwidget,
+QWidget#tab_home,
+QWidget#tab_logs,
+QWidget#tab_config,
+QWidget#widget_2,
+QWidget#left_Widget,
+QWidget#right_Widget {
+    background-color: #0a0a0a;
+    color: #f2f2f2;
+}
+
+QLabel {
+    background-color: transparent;
+    color: #d4d4d4;
+}
+
+QMenuBar, QStatusBar {
+    background-color: #050505;
+    color: #8c8c8c;
+    border: none;
+}
+
+/* --- Underline Tabs --- */
+QTabWidget::pane {
+    border: none;
+    border-top: 1px solid #222222;
+    background-color: #0a0a0a;
+}
+
+QTabBar::tab {
+    background-color: transparent;
+    color: #7a7a7a;
+    padding: 8px 18px;
+    margin-right: 4px;
+    border: none;
+    border-bottom: 2px solid transparent;
+    font-weight: 600;
+}
+
+QTabBar::tab:hover {
+    color: #d4d4d4;
+}
+
+QTabBar::tab:selected {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+}
+
+/* --- Outer Section Cards --- */
+QGroupBox {
+    background-color: #141414;
+    border: 1px solid #262626;
+    border-radius: 10px;
+    margin-top: 16px;
+    padding: 8px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #8c8c8c;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 4px;
+    top: 0px;
+    padding: 0px 2px;
+    background-color: transparent;
+}
+
+QGroupBox#group_controls {
+    margin-top: 0px;
+    padding: 6px 10px;
+    background-color: #141414;
+    border: 1px solid #262626;
+    border-radius: 10px;
+}
+
+/* --- Inner KPI Tiles --- */
+QGroupBox#cell_Box,
+QGroupBox#dir_Box,
+QGroupBox#velForward_Box,
+QGroupBox#velAngular_Box,
+QGroupBox#velLeft_Box,
+QGroupBox#velRight_Box,
+QGroupBox#distTotal_Box {
+    background-color: #0f0f0f;
+    border: 1px solid #242424;
+    border-radius: 8px;
+    margin-top: 14px;
+    padding: 4px 6px;
+    font-size: 10px;
+    font-weight: 600;
+    color: #808080;
+}
+
+/* --- Buttons --- */
+QPushButton {
+    background-color: #1f1f1f;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    padding: 6px 14px;
+    color: #e5e5e5;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #2b2b2b;
+    border-color: #4d4d4d;
+}
+
+QPushButton:pressed {
+    background-color: #171717;
+}
+
+/* Active toggle (Receive Logs) — high-contrast inverted white */
+QPushButton:checked {
+    background-color: #f2f2f2;
+    border-color: #ffffff;
+    color: #0a0a0a;
+    font-weight: 600;
+}
+
+QPushButton:checked:hover {
+    background-color: #d9d9d9;
+}
+
+/* Connect button — crisp subtle light border */
+QPushButton#btn_connect {
+    border-color: #666666;
+    color: #f2f2f2;
+}
+
+QPushButton#btn_connect:hover {
+    background-color: #2b2b2b;
+    border-color: #a3a3a3;
+    color: #ffffff;
+}
+
+/* Emergency stop button — red alert accent */
+QPushButton#btn_stop {
+    background-color: #2d1417;
+    border-color: #8f242f;
+    color: #fca5a5;
+    font-weight: 600;
+}
+
+QPushButton#btn_stop:hover {
+    background-color: #dc2626;
+    border-color: #ef4444;
+    color: #ffffff;
+}
+
+QPushButton#btn_stop:pressed {
+    background-color: #b91c1c;
+}
+
+/* --- Checkboxes --- */
+QCheckBox {
+    color: #d4d4d4;
+    spacing: 6px;
+}
+
+QCheckBox::indicator {
+    width: 15px;
+    height: 15px;
+    background-color: #141414;
+    border: 1px solid #3a3a3a;
+    border-radius: 4px;
+}
+
+QCheckBox::indicator:hover {
+    border-color: #737373;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #f2f2f2;
+    border-color: #ffffff;
+}
+
+/* --- Combo Boxes & Spin Box (with visible CSS arrows) --- */
+QComboBox,
+QSpinBox {
+    background-color: #141414;
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    color: #f2f2f2;
+}
+
+QComboBox {
+    padding: 4px 26px 4px 10px;
+}
+
+QSpinBox {
+    padding: 4px 24px 4px 10px;
+    min-width: 28px;
+    min-height: 20px;
+    selection-background-color: transparent;
+    selection-color: #f2f2f2;
+}
+
+QComboBox:hover,
+QSpinBox:hover {
+    border-color: #4d4d4d;
+}
+
+QComboBox:focus,
+QSpinBox:focus {
+    border-color: #8c8c8c;
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 24px;
+    border: none;
+    background-color: transparent;
+}
+
+QComboBox::down-arrow {
+    width: 0px;
+    height: 0px;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 5px solid #9a9a9a;
+}
+
+QComboBox::down-arrow:hover {
+    border-top-color: #f5f5f5;
+}
+
+QSpinBox::up-button,
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    width: 20px;
+    background-color: transparent;
+    border: none;
+    border-left: 1px solid #262626;
+    margin-right: 1px;
+}
+
+QSpinBox::up-button {
+    subcontrol-position: top right;
+    border-top-right-radius: 5px;
+    border-bottom: 1px solid #262626;
+    margin-top: 1px;
+}
+
+QSpinBox::down-button {
+    subcontrol-position: bottom right;
+    border-bottom-right-radius: 5px;
+    margin-bottom: 1px;
+}
+
+QSpinBox::up-button:hover,
+QSpinBox::down-button:hover {
+    background-color: #262626;
+}
+
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #1c1c1c;
+}
+
+QSpinBox::up-arrow {
+    width: 0px;
+    height: 0px;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-bottom: 5px solid #9a9a9a;
+}
+
+QSpinBox::down-arrow {
+    width: 0px;
+    height: 0px;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 5px solid #9a9a9a;
+}
+
+QSpinBox::up-arrow:disabled,
+QSpinBox::up-arrow:off {
+    border-bottom-color: #404040;
+}
+
+QSpinBox::down-arrow:disabled,
+QSpinBox::down-arrow:off {
+    border-top-color: #404040;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #141414;
+    border: 1px solid #2e2e2e;
+    selection-background-color: #333333;
+    selection-color: #ffffff;
+    outline: none;
+}
+
+/* --- Vertical Sensor Bars (white/grey = clear, gold = wall, red = too close) --- */
+QProgressBar {
+    background-color: #0d0d0d;
+    border: 1px solid #292929;
+    border-radius: 6px;
+    text-align: center;
+    color: #f2f2f2;
+}
+
+QProgressBar::chunk {
+    background: qlineargradient(x1:0, y1:1, x2:0, y2:0,
+                                stop:0 #a3a3a3, stop:1 #f5f5f5);
+    border-radius: 5px;
+    margin: 1px;
+}
+
+/* Wall detected — muted spacecraft / visor gold */
+QProgressBar[wallState="detected"] {
+    border-color: #6b5020;
+}
+
+QProgressBar[wallState="detected"]::chunk {
+    background: qlineargradient(x1:0, y1:1, x2:0, y2:0,
+                                stop:0 #7a5c24, stop:0.6 #c49a3c, stop:1 #f0d890);
+    border-radius: 5px;
+    margin: 1px;
+}
+
+/* Wall too close — red warning */
+QProgressBar[wallState="tooClose"] {
+    border-color: #7f1d1d;
+}
+
+QProgressBar[wallState="tooClose"]::chunk {
+    background: qlineargradient(x1:0, y1:1, x2:0, y2:0,
+                                stop:0 #b91c1c, stop:1 #ef4444);
+    border-radius: 5px;
+    margin: 1px;
+}
+
+/* --- Horizontal Total Distance Bar (white/grey = normal, gold = >= 1 cell, red = over threshold) --- */
+QProgressBar#bar_totalDist {
+    background-color: #0d0d0d;
+    border: 1px solid #292929;
+    border-radius: 5px;
+}
+
+QProgressBar#bar_totalDist::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #737373, stop:1 #f5f5f5);
+    border-radius: 4px;
+    margin: 1px;
+}
+
+/* Reached >= 1 cell distance — spacecraft gold */
+QProgressBar#bar_totalDist[distState="cell"] {
+    border-color: #6b5020;
+}
+
+QProgressBar#bar_totalDist[distState="cell"]::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #7a5c24, stop:0.6 #c49a3c, stop:1 #f0d890);
+    border-radius: 4px;
+    margin: 1px;
+}
+
+/* Past threshold — red alert */
+QProgressBar#bar_totalDist[distState="alert"] {
+    border-color: #7f1d1d;
+}
+
+QProgressBar#bar_totalDist[distState="alert"]::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #b91c1c, stop:1 #ef4444);
+    border-radius: 4px;
+    margin: 1px;
+}
+
+/* --- Scrollbars --- */
+QScrollBar:vertical {
+    background: #0a0a0a;
+    width: 10px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #2e2e2e;
+    border-radius: 5px;
+    min-height: 24px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #4a4a4a;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+}

@@ -70,5 +70,6 @@
         <file>fonts/JetBrains_Mono/static/JetBrainsMono-SemiBoldItalic.ttf</file>
         <file>fonts/JetBrains_Mono/static/JetBrainsMono-Thin.ttf</file>
         <file>fonts/JetBrains_Mono/static/JetBrainsMono-ThinItalic.ttf</file>
+        <file>themes/asimov_dark.qss</file>
     </qresource>
 </RCC>

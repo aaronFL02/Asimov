@@ -13,12 +13,22 @@ qt_add_executable(gui
     mainwindow.h
     mainwindow.ui
     resources.qrc
+    arcgaugewidget.h
+    arcgaugewidget.cpp
+    themes/asimov_dark.qss
+    mazewidget.h
+    mazewidget.cpp
 )
 
 target_link_libraries(gui
     PRIVATE
         Qt::Core
         Qt::Widgets
+)
+
+target_include_directories(gui
+    PRIVATE
+        ${CMAKE_CURRENT_SOURCE_DIR}
 )
 
 include(GNUInstallDirs)
