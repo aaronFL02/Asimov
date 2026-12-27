@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "variables": [
+    { "wire_id": 1,  "key": "timestamp_ms", "name": "Time",        "type": "uint32", "scale": 0.001, "unit": "s",     "category": "TIMING",  "role": "timestamp_ms" },
+
+    { "wire_id": 2,  "key": "pos_x",        "name": "Pos X",       "type": "uint8",  "scale": 1.0,   "unit": "cell",  "category": "POSE",    "role": "pos_x" },
+    { "wire_id": 3,  "key": "pos_y",        "name": "Pos Y",       "type": "uint8",  "scale": 1.0,   "unit": "cell",  "category": "POSE",    "role": "pos_y" },
+    { "wire_id": 4,  "key": "heading",      "name": "Heading",     "type": "uint8",  "scale": 1.0,   "unit": "dir",   "category": "POSE",    "role": "heading" },
+    { "wire_id": 5,  "key": "dist_total",   "name": "Dist Total",  "type": "uint16", "scale": 1.0,   "unit": "mm",    "category": "POSE",    "role": "dist_total" },
+
+    { "wire_id": 6,  "key": "vel_left",     "name": "Vel Left",    "type": "int16",  "scale": 0.1,   "unit": "mm/s",  "category": "MOTORS",  "role": "vel_left" },
+    { "wire_id": 7,  "key": "vel_right",    "name": "Vel Right",   "type": "int16",  "scale": 0.1,   "unit": "mm/s",  "category": "MOTORS",  "role": "vel_right" },
+    { "wire_id": 8,  "key": "vel_forward",  "name": "Vel Forward", "type": "int16",  "scale": 0.1,   "unit": "mm/s",  "category": "MOTORS",  "role": "custom" },
+    { "wire_id": 9,  "key": "vel_angular",  "name": "Vel Angular", "type": "int16",  "scale": 0.001, "unit": "rad/s", "category": "MOTORS",  "role": "custom" },
+    { "wire_id": 10, "key": "pwm_left",     "name": "PWM Left",    "type": "int16",  "scale": 0.01,  "unit": "%",     "category": "MOTORS",  "role": "custom" },
+    { "wire_id": 11, "key": "pwm_right",    "name": "PWM Right",   "type": "int16",  "scale": 0.01,  "unit": "%",     "category": "MOTORS",  "role": "custom" },
+
+    { "wire_id": 12, "key": "sensor_l",     "name": "Sensor L",    "type": "uint16", "scale": 1.0,   "unit": "mm",    "category": "SENSORS", "role": "sensor_l" },
+    { "wire_id": 13, "key": "sensor_fl",    "name": "Sensor FL",   "type": "uint16", "scale": 1.0,   "unit": "mm",    "category": "SENSORS", "role": "sensor_fl" },
+    { "wire_id": 14, "key": "sensor_fr",    "name": "Sensor FR",   "type": "uint16", "scale": 1.0,   "unit": "mm",    "category": "SENSORS", "role": "sensor_fr" },
+    { "wire_id": 15, "key": "sensor_r",     "name": "Sensor R",    "type": "uint16", "scale": 1.0,   "unit": "mm",    "category": "SENSORS", "role": "sensor_r" },
+
+    { "wire_id": 16, "key": "walls_mask",   "name": "Walls Mask",  "type": "uint8",  "scale": 1.0,   "unit": "bits",  "category": "WALLS",   "role": "walls_mask" },
+    { "wire_id": 17, "key": "wall_front",   "name": "Wall Front",  "type": "uint8",  "scale": 1.0,   "unit": "bool",  "category": "WALLS",   "role": "custom" },
+    { "wire_id": 18, "key": "wall_left",    "name": "Wall Left",   "type": "uint8",  "scale": 1.0,   "unit": "bool",  "category": "WALLS",   "role": "custom" },
+    { "wire_id": 19, "key": "wall_right",   "name": "Wall Right",  "type": "uint8",  "scale": 1.0,   "unit": "bool",  "category": "WALLS",   "role": "custom" },
+
+    { "wire_id": 20, "key": "pid_lin_err",  "name": "PID Lin Err", "type": "int16",  "scale": 0.1,   "unit": "mm/s",  "category": "PID",     "role": "custom" },
+    { "wire_id": 21, "key": "pid_lin_out",  "name": "PID Lin Out", "type": "int16",  "scale": 0.01,  "unit": "%",     "category": "PID",     "role": "custom" },
+    { "wire_id": 22, "key": "pid_ang_err",  "name": "PID Ang Err", "type": "int16",  "scale": 0.001, "unit": "rad/s", "category": "PID",     "role": "custom" },
+    { "wire_id": 23, "key": "pid_ang_out",  "name": "PID Ang Out", "type": "int16",  "scale": 0.01,  "unit": "%",     "category": "PID",     "role": "custom" }
+  ]
+}

@@ -1,10 +1,28 @@
 cmake_minimum_required(VERSION 3.19)
 project(gui LANGUAGES CXX)
 
-find_package(Qt6 6.5 REQUIRED COMPONENTS Core Widgets)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+find_package(Qt6 6.7 REQUIRED COMPONENTS Core Widgets)
 
 qt_standard_project_setup()
 set(CMAKE_AUTORCC ON)
+
+include(FetchContent)
+FetchContent_Declare(NeoQCP
+    GIT_REPOSITORY https://github.com/SciQLop/NeoQCP.git
+    GIT_TAG main
+)
+find_package(Qt6 6.7 REQUIRED COMPONENTS
+    Core
+    Gui
+    GuiPrivate
+    Widgets
+    Svg
+    PrintSupport
+)
+FetchContent_MakeAvailable(NeoQCP)
 
 qt_add_executable(gui
     WIN32 MACOSX_BUNDLE
@@ -12,18 +30,27 @@ qt_add_executable(gui
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
-    resources.qrc
     arcgaugewidget.h
     arcgaugewidget.cpp
-    themes/asimov_dark.qss
     mazewidget.h
     mazewidget.cpp
+    graphpanelwidget.h
+    graphpanelwidget.cpp
+    segmentedtoggle.h
+    segmentedtoggle.cpp
+    resources.qrc
+    schemas/variables.json
+    telemetryschema.h telemetryschema.cpp
+    telemetrysession.h telemetrysession.cpp
+    schemas/schemas.json
+    telemetrytablemodel.h telemetrytablemodel.cpp
 )
 
 target_link_libraries(gui
     PRIVATE
         Qt::Core
         Qt::Widgets
+        NeoQCP::NeoQCP
 )
 
 target_include_directories(gui

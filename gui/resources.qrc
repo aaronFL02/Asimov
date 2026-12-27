@@ -71,5 +71,8 @@
         <file>fonts/JetBrains_Mono/static/JetBrainsMono-Thin.ttf</file>
         <file>fonts/JetBrains_Mono/static/JetBrainsMono-ThinItalic.ttf</file>
         <file>themes/asimov_dark.qss</file>
+        <file>schemas/variables.json</file>
+        <file>schemas/schemas.json</file>
+        <file>icons/galacticEmpirePNG.png</file>
     </qresource>
 </RCC>
